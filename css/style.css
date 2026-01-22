@@ -1,0 +1,71 @@
+.custom-logo-size {
+    height: 65px;
+}
+
+.addToCartBtn {
+    width: 250px;
+    margin-left: 10px;
+}
+
+.nav-item {
+    transition: 1s;
+    border-top: 1px solid green;
+    margin-left: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.nav-item:hover {
+    background-color: green;
+}
+
+.nav-item a:hover {
+    color: white;
+}
+
+.dropdown-menu li a {
+    font-weight: bold;
+}
+
+.dropdown-menu li a:hover {
+    background: green;
+}
+
+.active-class {
+    background-color: green;
+    border-top: 1px solid green;
+    color: white;
+    border-radius: 5px;
+}
+
+.img-container {
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.zoom-img {
+    object-fit: cover;
+    transition: transform 1s ease;
+    display: block;
+}
+
+.img-container:hover .zoom-img {
+    transform: scale(1.5);
+}
+
+.qty-box {
+    max-width: 180px;
+}
+
+.add-to-cart {
+    max-width: 180px;
+}
+
+.qty-input {
+    text-align: center;
+    font-weight: bold;
+}
+
+.text-formatter {
+    text-align: justify;
+}
